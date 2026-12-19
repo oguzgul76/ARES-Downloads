@@ -1,9 +1,1 @@
-{
-  "channel": "stable",
-  "core_sha256": "631A542D3D0A3E088C0858F066A7DEBB1C3233366A05EB937492915C73C9B496",
-  "package_type": "v3_no_update",
-  "previous": "BUNDLED",
-  "product": "ARES",
-  "sequence": 0,
-  "signature": "syCuDJ1hMm9gMh4TFJFORV0Q57p8anbp9dD88hRejR8g6ZJaOr/UDV0leu+1OAjd/hK3E45CCadgXEWI0VmdDA=="
-}
+{"base_version":"7.63","channel":"stable","core_sha256":"631A542D3D0A3E088C0858F066A7DEBB1C3233366A05EB937492915C73C9B496","package_type":"module_patch_v3","policy_version":1,"product":"ARES","protocol":"ares-python-delta-v3","sequence":1,"sha256":"47CCBD99D8A145A226C7CB2309458AE6F373363BF24885E4738072B6787195FE","signature":"7ft8+76P9Ac/laRVKiQ6D1FwdHrOB1p3JQWfCyDUeaUOMQBeMYbHbo6hUZWHtjqw+TzhSzrU8dKwwD9LOqhwDw==","url":"https://raw.githubusercontent.com/oguzgul76/ARES-Downloads/ares-v3-updates/patches/ARES-7.63.1.arespatch","version":"7.63.1"}
